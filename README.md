@@ -30,7 +30,11 @@ La carte électronique a été conçue sous **Proteus** (schéma puis routage), 
 
 ![Routage du circuit imprimé sous Proteus](images/03-routage-pcb-proteus.png)
 
-La carte réalisée (version « MBG V1 »), vue de dessus puis de dessous avec les capteurs :
+La carte gravée (version « MBG V1 »), avant la soudure des composants :
+
+![Carte gravée MBG V1 avant soudure](images/11-carte-gravee-mbg-v1.jpg)
+
+La carte réalisée, vue de dessus puis de dessous avec les capteurs :
 
 ![Carte électronique, face composants](images/04-carte-dessus.jpg)
 
@@ -47,6 +51,12 @@ Le châssis a été modélisé en 3D sous **Tinkercad**, en tenant compte des di
 ![Châssis imprimé, vue de dessus](images/08-chassis-dessus.jpg)
 
 ![Châssis imprimé, vue de profil](images/09-chassis-profil.jpg)
+
+## Tests
+
+La carte a été testée sur alimentation de laboratoire, avec mesures au multimètre pour valider l'alimentation et les signaux avant l'intégration complète.
+
+![Tests de la carte sur alimentation de laboratoire](images/10-tests-carte-alimentation.jpg)
 
 ## État d'avancement
 
