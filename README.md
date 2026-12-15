@@ -58,6 +58,12 @@ La carte a été testée sur alimentation de laboratoire, avec mesures au multim
 
 ![Tests de la carte sur alimentation de laboratoire](images/10-tests-carte-alimentation.jpg)
 
+Le robot en action sur le tracé du labyrinthe ligne : suivi de ligne, gestion des intersections et arrivée sur le cercle noir.
+
+![Le robot pendant le test, en approche du cercle d'arrivée](images/12-test-video-arrivee.jpg)
+
+🎥 [Voir la vidéo du test](video-test-robot.mp4)
+
 ## État d'avancement
 
 Ce dépôt documente la phase de conception (compte-rendu 1 du projet, janvier 2026) : agencement, schéma électrique, routage, fabrication de la carte et du châssis. Le code STM32 et les résultats des essais seront ajoutés ici.
