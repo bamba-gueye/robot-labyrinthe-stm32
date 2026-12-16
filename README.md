@@ -62,7 +62,9 @@ Le robot en action sur le tracé du labyrinthe ligne : suivi de ligne, gestion d
 
 ![Le robot pendant le test, en approche du cercle d'arrivée](images/12-test-video-arrivee.jpg)
 
-🎥 [Voir la vidéo du test](video-test-robot.mp4)
+[![Vidéo du test du robot labyrinthe](images/video-test-robot.gif)](https://github.com/bamba-gueye/robot-labyrinthe-stm32/raw/main/video-test-robot.mp4)
+
+*▶️ Clique sur l'animation pour voir la vidéo complète du test (14 s).*
 
 ## État d'avancement
 
