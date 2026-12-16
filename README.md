@@ -25,7 +25,7 @@ Le projet a commencé par un schéma d'agencement des composants dessiné à tai
 La carte électronique a été conçue sous **Proteus** (schéma puis routage), gravée et soudée par nos soins. Elle intègre :
 
 - **5 capteurs infrarouges CNY70** : 1 à l'avant pour détecter une sortie de piste, 2 pour le suivi de ligne, 1 à gauche et 1 à droite pour détecter les passages latéraux
-- Une carte de développement **STM32 Nucleo-F303K8**
+- Une carte de développement **STM32 Nucleo-F303K8**, programmée en C++ sous l'IDE Arm Mbed (Mbed OS)
 - Un pont en H **L298N** pour piloter les 2 moteurs **Pololu** (50:1 Micro Metal Gearmotor HP, roues 42 × 19 mm)
 - Une alimentation par batterie 3,7 V avec module boost réglable (LM2577) et régulateur 7805
 - Une bille de roulement Pololu et un interrupteur ON/ON
