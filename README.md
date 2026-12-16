@@ -4,6 +4,10 @@ Robot autonome conçu pour un tournoi de résolution de labyrinthe : trouver le 
 
 Projet réalisé en groupe de 3 étudiants dans le cadre du BUT GEII (IUT d'Aix-Marseille), module AP29, semestre 3 (2e année). Volume du projet : 35 h encadrées au premier semestre + 40 h au second, plus des heures en libre accès en salle robotique.
 
+🎥 **Vidéo du test du robot :**
+
+https://github.com/user-attachments/assets/a2852d67-95de-4439-99f9-838139ca8557
+
 ## Le défi
 
 - Robot contenu dans un cube de **150 mm** de côté maximum, autonome, avec sa propre source d'énergie, sans communication vers l'extérieur pendant l'épreuve.
