@@ -1,8 +1,6 @@
 // Robot labyrinthe (PotiBot) — BUT2 GEII, AP29 AII Groupe b
 // Programme STM32 Nucleo-F303K8 en C++ sous Mbed OS (Keil Studio).
-// Source récupérée le 17/12/2026 : version « V2 » envoyée par
-// GUEYE Mohamadou Bamba à MBAE Rania le 13/05/2026 (code dans le corps du mail).
-// Travail d'équipe : GUEYE Mohamadou Bamba, MBAE Rania (Eliott Zimmerman absent).
+// Source récupérée le 17/12/2026 : version « V2 » du 13/05/2026, conservée dans les échanges du binôme pendant le projet. Travail en binôme (BUT2 GEII, AP29 AII Groupe b).
 // Note : une version V3 a existé ensuite (binaires téléchargés les 16-17/05/2026,
 // brochage différent sur la capture Keil Studio) ; elle reste recherchée à l'IUT.
 
