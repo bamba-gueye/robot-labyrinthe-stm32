@@ -77,7 +77,7 @@ Le programme assure le suivi de ligne et la gestion des intersections du labyrin
 
 *Capture du projet dans Keil Studio : brochage, gains de régulation et encodeurs.*
 
-Le programme a été développé en équipe : assemblage et ajustements communs, chacun apportant ses parties. La version publiée ici (V2, mai 2026) est celle échangée pendant le projet ; une version V3 a ensuite fait évoluer le brochage, visible sur la capture ci-dessus.
+Le programme a été développé en binôme : assemblage et ajustements communs, chacun apportant ses parties. La version publiée ici (V2, mai 2026) est celle échangée pendant le projet ; une version V3 a ensuite fait évoluer le brochage, visible sur la capture ci-dessus.
 
 ## Tests
 
