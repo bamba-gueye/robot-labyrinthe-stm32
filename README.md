@@ -62,13 +62,13 @@ La carte a été testée sur alimentation de laboratoire, avec mesures au multim
 
 ![Tests de la carte sur alimentation de laboratoire](images/10-tests-carte-alimentation.jpg)
 
-Le robot en action sur le tracé du labyrinthe ligne : suivi de ligne, gestion des intersections et arrivée sur le cercle noir.
+Le robot en action sur le tracé du labyrinthe : suivi de ligne, gestion des intersections et arrivée sur le cercle noir.
 
 ![Le robot pendant le test, en approche du cercle d'arrivée](images/12-test-video-arrivee.jpg)
 
-[![Vidéo du test du robot labyrinthe](images/video-test-robot.gif)](https://github.com/bamba-gueye/robot-labyrinthe-stm32/raw/main/video-test-robot.mp4)
+[![Vidéo du test du robot labyrinthe](images/video-test-robot.gif)](https://github.com/user-attachments/assets/a2852d67-95de-4439-99f9-838139ca8557)
 
-*▶️ Clique sur l'animation pour voir la vidéo complète du test (14 s).*
+*▶️ Clique sur l'animation pour voir la vidéo complète du test.*
 
 ## État d'avancement
 
